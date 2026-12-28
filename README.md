@@ -205,4 +205,4 @@ clutch/
 
 ## Licenca
 
-MIT. Consulte [LICENSE](LICENSE).
+MIT. O arquivo de licenca ainda nao foi incluido no repositorio.
